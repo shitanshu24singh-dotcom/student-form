@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+      <head>
+            <style>
+                  form{border-radius:05px; background-color:#f2f2f2; padding:05px;}
+
+                  input[type=text]
+                        {box-sizing: border-box;
+                         border:1px solid #ccc;
+                         border-radius:4px;
+                         display:inline-block;
+                         width:100%;
+                         padding:12px;
+                         margin:8px 0;}
+                  input[type=number]
+                        {box-sizing: border-box;
+                         border:1px solid #ccc;
+                         border-radius:4px;
+                         display:inline-block;
+                         width:100%;
+                         padding:12px;
+                         margin:8px 0;}
+                  input[type=date]
+                        {box-sizing: border-box;
+                         border:1px solid #ccc;
+                         border-radius:4px;
+                         display:inline-block;
+                         width:100%;
+                         padding:12px;
+                         margin:8px 0;}
+                  input[type=tel]
+                        {box-sizing: border-box;
+                         border:1px solid #ccc;
+                         border-radius:4px;
+                         display:inline-block;
+                         width:100%;
+                         padding:12px;
+                         margin:8px 0;}
+                  select[type=option]
+                        {box-sizing: border-box;
+                        border:1px solid #ccc;
+                        border-radius:4px;
+                        display:inline-block;
+                        width:100%;
+                        padding:12px;
+                        margin:8px 0;}
+
+                  button[type=button]
+                              {box-sizing: border-box;
+                              border:1px solid #ccc;
+                              border-radius:4px;
+                              display:inline-block;
+                              width:100%;
+                              padding:12px;
+                              margin:8px 0;}
+
+                  button[type=button]:hover{background-color:#45a049;color:white;}
+            </style>
+      </head>
+
+      <body>
+            <h1>Survey Form</h1>
+            <form>
+            <label for="name1">Name</label><br>
+            <input id="Name" type="text" name="survey form" value="John Marry"><br>
+            <label for="email">Email</label><br>
+            <input id="name" type="text" name="survey form" value=""><br>
+            <label for="age">age</label><br>
+            <input id="age" type="number" name="survey form" min="00" max="999"><br>
+            <label for="age">D.O.B</label><br>
+            <input id="age" type="date" name="survey form" ><br>
+            <label for="phone">Phone number:</label><br>
+            <input id="phone" type="Tel" name="phone" pattern="[0-9]{5}-[0-9]{5}" placeholder="12345-67890" ><br><br>
+
+            <label for="option">Which option best describe you</label><br>
+            <select id="option" name="survey form" type="option">
+                  <option value="student">student</option>
+                  <option value="professional">professional</option>
+                  <option value="fresher">fresher</option>
+                  <option value="other">other</option>
+            </select><br>
+
+
+                  <p>Would you recommend your friend:</p>
+                  <input id="yes" type="radio" name="recommened" value="yes">
+                  <label for="yes">yes</label><br>
+                  <input id="no" type="radio" name="recommened" value="no">
+                  <label for="no">no</label><br>
+
+
+
+                  <p>Language & Frameworks know (check all that apply):</p>
+                  <input id="C" type="radio" name="language" value="C">
+                  <label for="C">C</label><br>
+                  <input id="C++" type="radio" name="language" value="C++">
+                  <label for="C++">C++</label><br>
+                  <input id="C#" type="radio" name="language" value="C#">
+                  <label for="C#">C#</label><br>
+                  <input id="java" type="radio" name="language" value="java">
+                  <label for="java">java</label><br>
+                  <input id="javascript" type="radio" name="language" value="javascript">
+                  <label for="javascript">javascript</label><br>
+                  <input id="react" type="radio" name="language" value="react">
+                  <label for="react">react</label><br>
+                  <input id="react" type="radio" name="language" value="Angular">
+                  <label for="angular">Angular</label><br>
+                  <input id="Django" type="radio" name="language" value="Django">
+                  <label for="Django">Django</label><br>
+                  <input id="spring" type="radio" name="language" value="spring">
+                  <label for="spring">spring</label><br>
+                  <input id="python" type="radio" name="language" value="python">
+                  <label for="python">python</label><br>
+
+            <br>
+                  <label for="select a file">Select a file</label><br>
+                  <input id="select a file" type="file" name="report" value=""><br><br>
+                  <label for="comments">Any Comments or Suggestions:</label><br>
+                  <input id="comments" type="text" name="comments" value="The wolf in forest">
+                  <br>
+            <button type="button">Submit</button><br>
+          </form>
+      </body>
+</html>
